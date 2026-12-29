@@ -3,6 +3,7 @@ version = "0.1.0"
 defaultTargets = [
     "gcksum_cube_optimal",
     "wgcksum_cube_suboptimal",
+    "ctz_skip_lists",
 ]
 
 [[require]]
@@ -17,4 +18,8 @@ roots = ["gcksum_cube_optimal"]
 [[lean_lib]]
 name = "wgcksum_cube_suboptimal"
 roots = ["wgcksum_cube_suboptimal"]
+
+[[lean_lib]]
+name = "ctz_skip_lists"
+roots = ["ctz_skip_lists"]
 
