@@ -98,6 +98,20 @@ current goal with an error, but I like to terminate incomplete proofs
 with `trace_state ; sorry` so incompleteness is a warning and
 unintentional mistakes jump out as errors.
 
+## Additional resources
+
+This project was in part an effort to build confidence in some of the
+trickier math problems in littlefs, and in part to learn about Lean and
+interactive theorem proving.
+
+During this journey, these resources proved (heh) very useful:
+
+- [Theorem Proving in Lean 4][lean-tpil4]
+- [A Beginner's Companion to Theorem Proving in Lean 4][lean-tpil4-companion]
+- [Is This the End of Handwritten Math? Introducing Lean (Video)][lean-is-this-the-end]
+- [Mathlib 4 Documentation][lean-mathlib-docs]
+- [Loogle][lean-loogle]
+
 ## Interesting results
 
 Hopefully this list will grow:
@@ -428,20 +442,6 @@ joke.
 [![Graph representation of a hepteract][hepteract.svg]][hypercube]
 
 Be not afraid! ([ref][hypercube])
-
-## Additional resources
-
-This project was in part an effort to build confidence in some of the
-trickier math problems in littlefs, and in part to learn about Lean and
-interactive theorem proving.
-
-During this journey, these resources proved (heh) very useful:
-
-- [Theorem Proving in Lean 4][lean-tpil4]
-- [A Beginner's Companion to Theorem Proving in Lean 4][lean-tpil4-companion]
-- [Is This the End of Handwritten Math? Introducing Lean (Video)][lean-is-this-the-end]
-- [Mathlib 4 Documentation][lean-mathlib-docs]
-- [Loogle][lean-loogle]
 
 
 [littlefs]: https://github.com/littlefs-project/littlefs
