@@ -1,6 +1,9 @@
 name = "littlefs-proofs"
 version = "0.1.0"
-defaultTargets = ["gcksum_cube_optimal"]
+defaultTargets = [
+    "gcksum_cube_optimal",
+    "wgcksum_cube_suboptimal",
+]
 
 [[require]]
 name = "mathlib"
@@ -10,4 +13,8 @@ rev = "v4.36.0"
 [[lean_lib]]
 name = "gcksum_cube_optimal"
 roots = ["gcksum_cube_optimal"]
+
+[[lean_lib]]
+name = "wgcksum_cube_suboptimal"
+roots = ["wgcksum_cube_suboptimal"]
 

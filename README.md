@@ -392,8 +392,9 @@ $`\mathrm{GF}(2^{2^n})`$. This would be more useful for non-CRC things
 like cryptographic hashes.
 
 Humorously, [`cube_τg_optimal`][cube_τg_optimal] actually proves
-$`\tau(x)=x^3`$ is suboptimal (TODO wait we can formalize this too). So
-far brute force suggests $`\tau(x)=x^{-1}`$ is optimal in
+$`\tau(x)=x^3`$ is suboptimal
+([`cube_τg_suboptimal`][cube_τg_suboptimal]). So far brute force
+suggests $`\tau(x)=x^{-1}`$ is optimal in
 $`\mathrm{GF}(2^4)`$, $`\mathrm{GF}(2^8)`$, and $`\mathrm{GF}(2^{16})`$,
 but things related to Fermat numbers are notorious for not exactly
 extrapolating ([ref][fermat-primes]).
@@ -476,4 +477,5 @@ During this journey, these resources proved (heh) very useful:
 [coprime_dvd_sub_of_coprime]: ./gcksum_cube_optimal.lean?raw=1#:~:text=lemma%20coprime_dvd_sub_of_coprime
 [any_τ_Δδ_le_half_univ]: ./gcksum_cube_optimal.lean?raw=1#:~:text=lemma%20any_τ_Δδ_le_half_univ
 [cube_Δδ_ge_half_univ]: ./gcksum_cube_optimal.lean?raw=1#:~:text=lemma%20cube_Δδ_ge_half_univ
+[cube_τg_suboptimal]: ./wgcksum_cube_suboptimal.lean?raw=1#:~:text=theorem%20cube_τg_suboptimal
 
